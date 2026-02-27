@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>متجر الأناقة Luxury | اليمن</title>
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;700;900&display=swap">
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="main-header">
+        <div class="logo">الأناقة<span>Luxury</span></div>
+        <nav>
+            <ul class="nav-menu">
+                <li onclick="filterProducts('all')">الرئيسية</li>
+                <li onclick="filterProducts('women')">نسائي</li>
+                <li onclick="filterProducts('men')">رجالي</li>
+                <li onclick="filterProducts('kids')">أطفال</li>
+                <li onclick="filterProducts('shoes')">أحذية</li>
+            </ul>
+        </nav>
+        <div class="cart-icon" onclick="toggleCart()">
+            <i class="fas fa-shopping-bag"></i>
+            <span id="cart-count">0</span>
+        </div>
+    </header>
+
+    <section id="category-banner" class="hero-banner">
+        <div class="hero-content">
+            <h1 id="banner-title">متجر الأناقة</h1>
+            <p id="banner-desc">أفخم الأزياء العالمية بأسعار محلية منافسة</p>
+            <div class="search-box">
+                <input type="text" id="product-search" placeholder="ابحث عن قطعة محددة..." onkeyup="searchProducts()">
+                <i class="fas fa-search"></i>
+            </div>
+        </div>
+    </section>
+
+    <main class="container">
+        <div id="product-grid" class="product-grid">
+            </div>
+    </main>
+
+    <div id="side-cart" class="side-cart">
+        <div class="cart-header">
+            <h3>سلة الطلبات</h3>
+            <i class="fas fa-times close-cart" onclick="toggleCart()"></i>
+        </div>
+        
+        <div id="cart-items" class="cart-items-list">
+            </div>
+
+        <div class="cart-footer">
+            <div class="total-row">
+                <span>الإجمالي التقريبي:</span>
+                <span id="total-final">0 ر.ي</span>
+            </div>
+            <button class="btn-whatsapp" onclick="checkoutWhatsApp()">
+                <i class="fab fa-whatsapp"></i> إرسال الطلب عبر واتساب
+            </button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
